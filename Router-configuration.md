@@ -44,7 +44,7 @@ You don´t need to do the quick setup now.
 
 # Install Firmware
 
-Then you login to the router. Connect to the The webinterface is accessible via [tplinkwifi.net](tplinkwifi.net). 
+Then you login to the router. Connect to the webinterface is accessible via [tplinkwifi.net](tplinkwifi.net). 
 
 Then update the firmware using the [official tutorial](https://www.tp-link.com/de/support/faq/1799/). Select the previously downloaded beta firmware and login again.
 
