@@ -22,20 +22,20 @@ Important that the powerbank has no shut off automatic. Alternatively check the 
 [Solar Powerbank](https://www.amazon.de/dp/B085W96732/ref=cm_sw_r_api_i_dl_YQJV9JR6S8Q4491X2QSW_0?_encoding=UTF8&psc=1)
 
 # Cable
-## from Powerbank USB to Router microUSB 
+## From Powerbank USB to Router microUSB 
 Included in the router delivery.
 
-## from Powerbank USB to Switch connection
+## From Powerbank USB to Switch connection
 [Adapter cable](https://www.amazon.de/Aukru-Konverter-Multi-Adapterkabel-Verschiedene-elektronische/dp/B08PP7H7KP/)
 
-## patch cable from Router to Switch
-[patch cable](https://kurze-kabel.de/p/premium-lan-patch-kabel-schwarz-cat-7-25cm)
+## Patch cable from Router to Switch
+[Patch cable](https://kurze-kabel.de/p/premium-lan-patch-kabel-schwarz-cat-7-25cm)
 Best to order cat. 7 or above patch cable for a better connection.
 
-## patch cable from Switch to Switch
+## Patch cable from Switch to Switch
 (tbc)
 
-## patch cable from Switch to ESP
+## Patch cable from Switch to ESP
 (tbc)
 
 ### Optional: cut cable on length by your own
