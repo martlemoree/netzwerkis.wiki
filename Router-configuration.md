@@ -38,7 +38,7 @@ Password: `admin`
 
 It is recommended that you change the device and the WiFi credentials. 
 
-<img src="https://user-images.githubusercontent.com/26109315/190378106-5958f46c-d47d-4be8-9b23-63df55f897f6.png" width="350">
+<img src="https://user-images.githubusercontent.com/26109315/190378106-5958f46c-d47d-4be8-9b23-63df55f897f6.png" width="450">
 
 You don´t need to do the quick setup now.
 
@@ -68,6 +68,6 @@ Then we recommend to deactivate WiFi. This saves energy and could improve the Wi
 
 Then connect again to the Router via WiFi and login to the configuration interface [tplinkwifi.net](tplinkwifi.net). Then connect the HUAWEI Stick and start the quick setup. 
 
-<img src="https://user-images.githubusercontent.com/26109315/190378723-3169658b-b5b5-4124-accb-3b7bb343f4a5.png" width="350">
+<img src="https://user-images.githubusercontent.com/26109315/190378723-3169658b-b5b5-4124-accb-3b7bb343f4a5.png" width="450">
 
 Select the 3G/4G mode. You don´t have to upload a modem configuration file for the Stick. After the quick setup is done, the connection should work.
