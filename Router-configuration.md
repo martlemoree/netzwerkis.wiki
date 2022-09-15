@@ -46,14 +46,12 @@ First insert the SIM card to the stick. It uses the big SIM size. If your SIM is
 
 Then plug the Stick directly in the computer/laptop. Normally it is recognized as a mass storage device, which contains some files. Click the setup file. After some secounds, a webpage with the URL [http://192.168.8.1/](http://192.168.8.1/) should open.
 
-There you have to change the device password and insert the PIN of the simcard (if a PIN is set):
+There you have to change the device password and insert the PIN of the simcard (if a PIN is set). If you don´t save the SIM PIN, every time the power connection is interrupted, someone has to plug in the stick and insert the SIM-PIN. So I think saving the PIN is the only possible option there.
 
+Then it is recommended that you check for firmware updates. This is possible via the update icon in the header of the webinterface.
 
-
-Then it is recommended that you check for firmware updates. This is possible via the update icon in the header of the Webinterface.
-
-#Video: [![Check for Updates](https://img.youtube.com/vi/vcj8h-0Y9Lc/0.jpg)](https://youtu.be/vcj8h-0Y9Lc)
+> 📹 [![Check for Updates](https://img.youtube.com/vi/vcj8h-0Y9Lc/0.jpg)](https://youtu.be/vcj8h-0Y9Lc)
 
 Then we recommend to deactivate WiFi. This saves energy and could improve the WiFi of the TP-Link Router.
 
-#Video: [![Check for Updates](https://img.youtube.com/vi/zE4_W3tqon0/0.jpg)](https://youtu.be/zE4_W3tqon0)
+> 📹 [![Deactivate WiFi](https://img.youtube.com/vi/zE4_W3tqon0/0.jpg)](https://youtu.be/zE4_W3tqon0)
