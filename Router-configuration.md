@@ -1,10 +1,13 @@
 This tutorial shows, how you can setup the mobile Router TP-Link AC750AC with the Huawei E8372 LTE Wingle.
 
-For more Details regarding the Hardware see XXX.
+
+<img src="https://user-images.githubusercontent.com/26109315/190372370-a571cc39-49e2-41e8-bd5a-e74494e4b2ca.png" width="150">
+
+For more Details regarding the Hardware see XXX (LINK HERE).
 
 # Background
 
-According to the [official TP-Link website](https://www.tp-link.com/de/support/3g-comp-list/tl-wr902ac/v3/), there are in germany only three Surfsticks officially supported. The Huawei E8372 doesn´t work with the default firmware.
+According to the [official TP-Link website](https://www.tp-link.com/de/support/3g-comp-list/tl-wr902ac/v3/), the router supports in germany only three Surfsticks officially. The Huawei E8372 doesn´t work with the default firmware.
 
 In the [TP-Link support forum](https://community.tp-link.com/en/home/forum/topic/245560?replyId=627034) a beta firmware from 2021 is mentioned. This firmware works.
 
@@ -38,7 +41,7 @@ It is recommended that you change the device and the WiFi credentials.
 
 # Install Firmware
 
-Then you login to the router. Connect to the The webinterface is accessible via [tplinkwifi.net](tplinkwifi.net).
+Then you login to the router. Connect to the The webinterface is accessible via [tplinkwifi.net](tplinkwifi.net). Then update the firmware using the [official tutorial](https://www.tp-link.com/de/support/faq/1799/). Select the previously downloaded beta firmware.
 
 # Surfstick setup
 
