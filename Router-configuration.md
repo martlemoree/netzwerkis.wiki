@@ -54,7 +54,7 @@ First insert the SIM card in the stick. It uses the big SIM size. If your SIM is
 
 Then plug the Stick directly in the computer/laptop. Normally it is recognized as a mass storage device, which contains some files. Click the setup file. After some seconds, a webpage with the URL [http://192.168.8.1/](http://192.168.8.1/) should open.
 
-There you have to change the device password and insert the PIN of the simcard (if a PIN is set). If you don´t save the SIM PIN, every time the power connection is interrupted, someone has to plug in the stick and insert the SIM-PIN. So I think saving the PIN is the only possible option for our usecase.
+There you have to change the device password and insert the PIN of the simcard (if a PIN is set). If you don´t save the SIM PIN, every time the power connection is interrupted, someone has to plug in the stick and insert the SIM-PIN. We assume saving the PIN is the only possible option for our usecase.
 
 Then it is recommended that you check for firmware updates. This is possible via the update icon in the header of the webinterface.
 
