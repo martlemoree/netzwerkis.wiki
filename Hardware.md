@@ -1,0 +1,44 @@
+# Surfstick
+[HUAWEI E8372 WiFi/WLAN LTE Modem](https://www.amazon.de/HUAWEI-E8372-WiFi-WLAN-Modem/dp/B014WMEJ2Q/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1HYSA72A1K9VK&keywords=huawei+e8372+lte+wingle&qid=1663230194&s=ce-de&sprefix=huawei+e8372+lte+wingle%2Celectronics%2C65&sr=1-3)
+
+# Router
+[TP-Link TL-WR902AC AC750 WLAN Nano Router](https://www.amazon.de/dp/B01MY5JIJ0?ref_=cm_sw_r_cp_ud_dp_63QPTQZAZVNX6T0HXG5K)
+
+Important to check the compatibility of stick and router. These two of the example normally don't work together. But the firmware of the stick can be updated to make it possible. (tbc)
+
+### Optional: Outdoor Router
+[Zyxel Cloud WiFi6 AX1800 Wireless Access Point](https://www.amazon.de/dp/B09925PHCZ/ref=cm_sw_r_api_i_H19D0D0Y5SMCGDTT1TW3_0)
+Better connection for outdoor projects and against weather conditions but more expensive.
+
+# Switch
+[TP-Link TL-SF1005D 5-Port Fast Ethernet-/Netzwerk-/Lan Switch](https://www.amazon.de/dp/B000FNFSPY?ref_=cm_sw_r_cp_ud_dp_2CKDGKCN80AXZ8C32GE9) 
+
+# Powerbank
+[INIU Power Bank](https://www.amazon.de/INIU-10000mAh-Ladeger%C3%A4t-Powerbank-kompatibel/dp/B07PNL5STG/ref=sr_1_4?keywords=iniu+powerbank&qid=1663230460&sr=8-4)
+
+Important that the powerbank has no shut off automatic. Alternatively check the minimum power consumption of the powerbank that it needs to stay on and calculate for the specific purpose. If it is to low you have to increase it artificially. Explained [here](https://apfelhirn.de/automatische-abschaltung-von-powerbanks-als-arduino-stromversorgung-bei-geringer-grundlast-verhindern/#:~:text=Um%20zu%20verhindern%2C%20dass%20die,Powerbank%20nicht%20zu%20schnell%20leerzulutschen.) Another way to prevent the shut off is to use the USB-C port.
+
+### Optional: Solar Powerbank
+[Solar Powerbank](https://www.amazon.de/dp/B085W96732/ref=cm_sw_r_api_i_dl_YQJV9JR6S8Q4491X2QSW_0?_encoding=UTF8&psc=1)
+
+# Cable
+## from Powerbank USB to Router microUSB 
+Included in the router delivery.
+
+## from Powerbank USB to Switch connection
+[Adapter cable](https://www.amazon.de/Aukru-Konverter-Multi-Adapterkabel-Verschiedene-elektronische/dp/B08PP7H7KP/)
+
+## patch cable from Router to Switch
+[patch cable](https://kurze-kabel.de/p/premium-lan-patch-kabel-schwarz-cat-7-25cm)
+Best to order cat. 7 or above patch cable for a better connection.
+
+## patch cable from Switch to Switch
+(tbc)
+
+## patch cable from Switch to ESP
+(tbc)
+
+### Optional: cut cable on length by your own
+[raw patch cable](https://www.mindfactory.de/product_info.php/300-00m-InLine-Cat--7a-Rohkabel-Verlegekabel-S-FTP-PiMF-1200MHz-Schwarz_1045433.html)
+[plugs](https://www.amazon.de/VCE-Crimpstecker-Netzwerkstecker-Verlegekabel-Einf%C3%A4delhilfe/dp/B07NZ41SLX/ref=sr_1_1_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=netzwerk+stecker&qid=1663235851&s=computers&sr=1-1-spons&psc=1)
+To reduce the cost and avoid too short or too long cables it would be possible to order cable and cut it to the necessary lengths. The plugs have to be connected on your own. This is just for professionals that can connect patch cables well. Otherwise connection problems can occur.
