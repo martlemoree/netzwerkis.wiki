@@ -12,10 +12,24 @@ In the [TP-Link support forum](https://community.tp-link.com/en/home/forum/topic
 
 # Preparation
 
-First you have to setup the router. You power it on using the included Micro USB-Cable. After some minutes, the startup is complete and a connection to the Router-WiFi is possible. Note, that the Network Name and passoword is printed on the back of the router (after the barcode).
+## Download firmware
 
-Default login:
-Username: `admin`
+Download the BETA-Firmware from the official Website [here](https://static.tp-link.com/beta/2021/202103/20210317/TL-WR902ACv3_EU_0.9.1_0.4_up_boot%5B210316-rel69921%5D.zip).
+
+You will get a .zip file. Extract the included .bin file:
+
+![image](https://user-images.githubusercontent.com/26109315/190355819-a0d657af-fe29-47c9-8bf8-fde4e920cd60.png)
+
+We need the file later.
+
+## Setup router
+
+You power it using the included micro USB-Cable. After some minutes, the startup is complete and a connection to the Router-WiFi is possible. Note, that the Network Name and password is printed on the back of the router (after the barcode).
+
+Configuration interface: [http://192.168.0.1/](http://192.168.0.1/)
+
+Default login:  
+Username: `admin`   
 Password: `admin`
 
 ## Router setup
@@ -24,4 +38,22 @@ It is recommended that you change the device and the WiFi credentials.
 
 # Install Firmware
 
-Go to 
+Then you login to the router. Connect to the The webinterface is accessible via [tplinkwifi.net](tplinkwifi.net).
+
+# Surfstick setup
+
+First insert the SIM card to the stick. It uses the big SIM size. If your SIM is smaller, there are adapters available.
+
+Then plug the Stick directly in the computer/laptop. Normally it is recognized as a mass storage device, which contains some files. Click the setup file. After some secounds, a webpage with the URL [http://192.168.8.1/](http://192.168.8.1/) should open.
+
+There you have to change the device password and insert the PIN of the simcard (if a PIN is set):
+
+
+
+Then it is recommended that you check for firmware updates. This is possible via the update icon in the header of the Webinterface.
+
+#Video: [![Check for Updates](https://img.youtube.com/vi/vcj8h-0Y9Lc/0.jpg)](https://youtu.be/vcj8h-0Y9Lc)
+
+Then we recommend to deactivate WiFi. This saves energy and could improve the WiFi of the TP-Link Router.
+
+#Video: [![Check for Updates](https://img.youtube.com/vi/zE4_W3tqon0/0.jpg)](https://youtu.be/zE4_W3tqon0)
