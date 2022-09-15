@@ -16,7 +16,7 @@ Better connection for outdoor projects and against weather conditions but more e
 # Powerbank
 [INIU Power Bank](https://www.amazon.de/INIU-10000mAh-Ladeger%C3%A4t-Powerbank-kompatibel/dp/B07PNL5STG/ref=sr_1_4?keywords=iniu+powerbank&qid=1663230460&sr=8-4)
 
-Important that the powerbank has no shut off automatic. Alternatively check the minimum power consumption of the powerbank that it needs to stay on and calculate for the specific purpose. If it is to low you have to increase it artificially. Explained [here](https://apfelhirn.de/automatische-abschaltung-von-powerbanks-als-arduino-stromversorgung-bei-geringer-grundlast-verhindern/#:~:text=Um%20zu%20verhindern%2C%20dass%20die,Powerbank%20nicht%20zu%20schnell%20leerzulutschen.) Another way to prevent the shut off is to use the USB-C port.
+Important that the powerbank has no shut off automatic. Alternatively check the minimum power consumption of the powerbank that it needs to stay on and calculate the consumption for the specific case. If it is too low you have to increase it artificially. Explained [here](https://apfelhirn.de/automatische-abschaltung-von-powerbanks-als-arduino-stromversorgung-bei-geringer-grundlast-verhindern/#:~:text=Um%20zu%20verhindern%2C%20dass%20die,Powerbank%20nicht%20zu%20schnell%20leerzulutschen.). Another way to prevent the shut off is to use the USB-C port.
 
 ### Optional: Solar Powerbank
 [Solar Powerbank](https://www.amazon.de/dp/B085W96732/ref=cm_sw_r_api_i_dl_YQJV9JR6S8Q4491X2QSW_0?_encoding=UTF8&psc=1)
