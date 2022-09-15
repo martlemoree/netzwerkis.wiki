@@ -36,7 +36,11 @@ Password: `admin`
 
 ## Router setup
 
-It is recommended that you change the device and the WiFi credentials. You don´t need to do the quick setup now. If asked, select the router mode (3G/4G).
+It is recommended that you change the device and the WiFi credentials. 
+
+![image](https://user-images.githubusercontent.com/26109315/190378106-5958f46c-d47d-4be8-9b23-63df55f897f6.png)
+
+You don´t need to do the quick setup now.
 
 # Install Firmware
 
