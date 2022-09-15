@@ -20,7 +20,7 @@ Download the BETA-Firmware from the official Website [here](https://static.tp-li
 
 You will get a .zip file. Extract the included .bin file:
 
-![image](https://user-images.githubusercontent.com/26109315/190355819-a0d657af-fe29-47c9-8bf8-fde4e920cd60.png)
+<img src="https://user-images.githubusercontent.com/26109315/190355819-a0d657af-fe29-47c9-8bf8-fde4e920cd60.png" width="150">
 
 We need the file later.
 
@@ -38,7 +38,7 @@ Password: `admin`
 
 It is recommended that you change the device and the WiFi credentials. 
 
-![image](https://user-images.githubusercontent.com/26109315/190378106-5958f46c-d47d-4be8-9b23-63df55f897f6.png)
+<img src="https://user-images.githubusercontent.com/26109315/190378106-5958f46c-d47d-4be8-9b23-63df55f897f6.png" width="250">
 
 You don´t need to do the quick setup now.
 
