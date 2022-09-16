@@ -15,4 +15,4 @@ Put a lock on the box so it get's even difficulter if someone still has the idea
 Note the mobile number of the card and the support number of the provider so it is possible to block it fast in case of robbing.
 
 ## Passwords
-Change the default passwords written on the devices. Can be done manually in the configuration window.
+Change the default passwords written on the devices (stick, router). Can be done manually in the configuration window.
