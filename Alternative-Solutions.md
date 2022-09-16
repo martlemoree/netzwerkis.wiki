@@ -10,11 +10,6 @@ Since the mobile 5G router is very expensive with 799.99€ (September 2022) ano
 
 LoRaWAN (Long Range Wide Area Network) is a network standard which allows connections for long distances. It is very energy efficient, but doesn´t offer a high bandwith.
 
-Range: 200 to 500 meters (inhouse)
-Message size: max. 16 kb
-Packet Error Rates (PER): 50 %
-Send and receive: Not simultaneously
-
 | Aspect   | LoRaWAN |
 |------------------------------------------------------------------------------------------|-------------------------------------------|
 | Range:   | 200 to 500 meters (with elements between) |
