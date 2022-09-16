@@ -29,7 +29,7 @@ For our usecase we can suggest data tariffs, because there you don´t pay for a 
 
 If the monthly data usage is known, a contract based tariff is normally the cheapest option.
 
-It is important that you select a tariff that allows machine-to-machine, M2M communication. Some providers exclude this in the terms and conditions. 
+It is important that you select a tariff that allows machine-to-machine (M2M) communication. Some providers exclude this in the terms and conditions. 
 
 ## Find a conventional contract
 
@@ -40,7 +40,7 @@ There are a lot websites that compare mobile tariffs. For example:
 * https://www.verivox.de/handytarife-vergleich/
 * https://www.finanztip.de/handytarife/
 
-You have to manually check the terms and conditions, because a filter is normally not offered for this requirement.
+You have to manually check the terms and conditions, because a filter criteria is normally not offered for the requirement of M2M communication.
 
 # IoT-tariffs
 
