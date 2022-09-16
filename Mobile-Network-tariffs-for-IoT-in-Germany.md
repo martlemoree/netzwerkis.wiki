@@ -2,7 +2,7 @@ The following page compares different options to realize a mobile network connec
 
 # Requirements
 
-First you have to decide if the project should use tariffs for private or business consumers. In germany for every private contract a personal identification is mandatory. So remember that the contract partner must be adapted when there is a change of personnel in the project.
+First you have to decide if the project should use tariffs for private or business consumers. In Germany is a personal identification for every private contract mandatory. So remember that the contract partner must be adapted when there is a change of personnel in the project.
 
 The latency of the connection depends on the network standard (see image below) and the used hardware. For our setup (see details [https://github.com/martlemoree/netzwerkis/wiki/Hardware-list](here)), we have measured a ping between 41 and 72 ms (4G/LTE).
 
@@ -11,7 +11,7 @@ The latency of the connection depends on the network standard (see image below) 
 ![image](https://user-images.githubusercontent.com/26109315/190599853-e8e0314f-d590-4469-bae7-e623dd8f33e5.png)   
 Source: https://www.5g-anbieter.info/speed/5g-ping.html (access 15.09.2022)
 
-# Checklist for tariff selection criteria
+# General checklist for tariff selection criteria
 
 Before you research for tariffs, we suggest that you answer the following questions:
 
@@ -25,7 +25,7 @@ Before you research for tariffs, we suggest that you answer the following questi
 
 This category includes tariffs for use in normal smartphones. We can differ between smartphone tariffs (with telephone, SMS and data) and data tariffs (just data usage, intended for surfsticks and mobile routers).
  
-For our usecase we can suggest data tariffs, because there you don´t pay for a included SMS or Telephone flatrate. You can decide between a monthly fee and a pay per use. Furtheremore there are contract and prepaid tariffs. Some tariffs limit the data usage after the included amount is used within a month.
+For our usecase we suggest data tariffs, because there you do not pay for an included SMS or telephone flatrate. You can decide between a monthly fee and a payment per useage. Furtheremore there are contract and prepaid tariffs. Some tariffs limit the data usage after the included amount is used within a month.
 
 If the monthly data usage is known, a contract based tariff is normally the cheapest option.
 
@@ -33,7 +33,7 @@ It is important that you select a tariff that allows machine-to-machine (M2M) co
 
 ## Find a conventional contract
 
-There are a lot websites that compare mobile tariffs. For example:
+There are a lot of websites that compare mobile tariffs. For example:
 
 * https://www.prepaid-wiki.de/
 * https://handytarife.check24.de/
@@ -44,13 +44,13 @@ You have to manually check the terms and conditions, because a filter criteria i
 
 # IoT-tariffs
 
-All network providers in germany offer special IoT-tariffs. You can also get IoT-Tarifs from resellers. IoT-Tariffs allow M2M communication. They offer normally less data volume compared to conventional tariffs.
+All network providers in Germany offer special IoT-tariffs. You can also get IoT-tariffs from resellers. IoT-Tariffs allow M2M communication. They normally offer less data volume compared to conventional tariffs.
 
 Most IoT-tariffs are available for business consumers. But some providers also offer tariffs for private use.
 
-## Find a IoT contract
+## Find an IoT contract
 
-In the german IoT-Market doesn´t exist comparison websites. Because of this, here a selection of companies.
+In the german IoT-Market do not exist comparison websites. Because of this, here is a selection of companies.
 
 Resellers
 
