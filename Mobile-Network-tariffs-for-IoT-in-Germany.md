@@ -62,6 +62,7 @@ Resellers
 * https://www.freenet-mobilfunk.de/lps/iot-sim-karte-smart-control/
 * https://www.oliviawireless.de/
 * https://1nce.com/
+* https://www.emnify.com/de/m2m-iot-sim-karte
 
 German Network providers
 
