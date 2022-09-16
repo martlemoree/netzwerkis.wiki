@@ -4,7 +4,12 @@ The following page compares different options to realize a mobile network connec
 
 First you have to decide if the project should use tariffs for private or business consumers. In germany for every private contract a personal identification is mandatory. So remember that the contract partner must be adapted when there is a change of personnel in the project.
 
-# Define selection criteria
+The latency of the connection depends on the network standard (see image below) and the used hardware. For our setup (see XXXX), we have measured a ping between 41 and 72 ms (4G/LTE).
+
+![image](https://user-images.githubusercontent.com/26109315/190599853-e8e0314f-d590-4469-bae7-e623dd8f33e5.png)   
+Source: https://www.5g-anbieter.info/speed/5g-ping.html (access 15.09.2022)
+
+# Checklist tariff selection criteria
 
 Before you research for tariffs, we suggest that you answer the following questions:
 
