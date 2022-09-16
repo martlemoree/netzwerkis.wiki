@@ -1,5 +1,10 @@
 # Surfstick
-[HUAWEI E8372 WiFi/WLAN LTE Modem](https://www.amazon.de/HUAWEI-E8372-WiFi-WLAN-Modem/dp/B014WMEJ2Q/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1HYSA72A1K9VK&keywords=huawei+e8372+lte+wingle&qid=1663230194&s=ce-de&sprefix=huawei+e8372+lte+wingle%2Celectronics%2C65&sr=1-3)
+To establish a WiFi connection for our prototype we used the
+[HUAWEI E8372 WiFi/WLAN LTE Modem](https://www.amazon.de/HUAWEI-E8372-WiFi-WLAN-Modem/dp/B014WMEJ2Q/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1HYSA72A1K9VK&keywords=huawei+e8372+lte+wingle&qid=1663230194&s=ce-de&sprefix=huawei+e8372+lte+wingle%2Celectronics%2C65&sr=1-3). This USB-surfstick can be used with a sim-card from any mobile-provider to connect to a mobile network. With the correct contract downloads with up to 150 MBit/s and uploads with up to 50 Mbit/s are possible. It contains a GSM/UMTS/LTE modem and can provide WiFi by connecting a device either via USB as well as wireless for 10 devices. With a size of ‎1.4x3x9.4cm and 40g of weight it's compact and light.
+
+For instructions on how to install this surfstick and connect it to the router, klick here XXX.
+
+Further technical information can be found on the official [Huawei website](https://consumer.huawei.com/en/routers/e8372/specs/).
 
 # Router
 [TP-Link TL-WR902AC AC750 WLAN Nano Router](https://www.amazon.de/dp/B01MY5JIJ0?ref_=cm_sw_r_cp_ud_dp_63QPTQZAZVNX6T0HXG5K)
