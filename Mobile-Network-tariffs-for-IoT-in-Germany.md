@@ -1,10 +1,8 @@
-The following page compares different tariffs for mobile network connection.
+The following page compares different options to realize a mobile network connection.
 
 # Requirements
 
-Our Usecase doesn´t need much data volume. We think less than 1 GB per month is enough. More im portant is a low latency and high availability. Furthermore, the uplink should be cheap.
-
-First you have to decide if the project should use tariffs for private or business consumers.
+First you have to decide if the project should use tariffs for private or business consumers. In germany for every private contract a personal identification is mandatory. So remember that the contract partner must be adapted when there is a change of personnel in the project.
 
 # Define selection criteria
 
@@ -13,6 +11,7 @@ Before you research for tariffs, we suggest that you answer the following questi
 * Will you use private or commercial tariffs?
 * Which network provider offers best network quality in the region of usage?
 * How much data usage can be expected?
+* Are there requirements regarding the latency?
 * When should it be possible to end the contract? After a month or some years?
 
 # Conventional Tariffs
@@ -46,5 +45,19 @@ Most IoT-tariffs are available for business consumers. But some providers also o
 
 In the german IoT-Market doesn´t exist comparison websites. Because of this, here a selection of companies.
 
-* https://www.thingsmobile.com/de/ (for private and business consumers, service in all three german networks)
-* 
+Resellers
+
+* https://www.thingsmobile.com/de/
+* https://www.iot-sim.tech/
+* https://www.m2m-mobil.de/
+* https://whereversim.de/
+* https://www.fusion-iot.de/
+* https://www.freenet-mobilfunk.de/lps/iot-sim-karte-smart-control/
+* https://www.oliviawireless.de/
+* https://1nce.com/
+
+German Network providers
+
+* https://iot.telefonica.de/
+* https://iot.telekom.com/de/netze-tarife/iot-tarife
+* https://www.vodafone.de/business/loesungen/internet-of-things/
