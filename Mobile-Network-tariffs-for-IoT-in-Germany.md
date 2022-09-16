@@ -2,7 +2,7 @@ The following page compares different options to realize a mobile network connec
 
 # Requirements
 
-First you have to decide if the project should use tariffs for private or business consumers. In Germany is a personal identification for every private contract mandatory. So remember that the contract partner must be adapted when there is a change of personnel in the project.
+First you have to decide if the project should use tariffs for private or business consumers. In Germany a personal identification for every private contract is mandatory. So remember that the contract partner must be adapted when there is a change of personnel in the project.
 
 The latency of the connection depends on the network standard (see image below) and the used hardware. For our setup (see details [https://github.com/martlemoree/netzwerkis/wiki/Hardware-list](here)), we have measured a ping between 41 and 72 ms (4G/LTE).
 
