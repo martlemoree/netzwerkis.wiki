@@ -5,3 +5,21 @@ Unfortunately surfsticks aren't produced and developed frequently anymore, since
 If a 5G is needed, there are other [options](https://maxwireless.de/2021/warum-kein-5g-usb-modem-surfstick/), though these are a lot more expensive.
 One solution is a mobile router with 5G, for example the [Nighthawk M5 5G WiFi 6 Mobiler Router](https://www.netgear.com/de/home/mobile-wifi/hotspots/mr5200/?cid=de-mobile-shopping-cpc&utm_source=shopping&utm_medium=cpc&utm_campaign=de-mobile-shopping-cpc&gclid=Cj0KCQjwvZCZBhCiARIsAPXbajuvwbQQ1u37km-AWmRUAKESWgCYTmfLeIzB7fdm-0ec-chPZPLD_2kaAjXdEALw_wcB). This router can be used in the same manner as our surfstick by inserting a sim-card. 
 Since the mobile 5G router is very expensive with 799.99€ (September 2022) another option would be to buy a smartphone that provides a 5G network. The most affordable models start from 200€ and are a cheaper option to the mobile router.
+
+# LoRaWAN
+
+LoRaWAN (Long Range Wide Area Network) is a network standard which allows connections for long distances. It is very energy efficient, but doesn´t offer a high bandwith.
+
+Range: 200 to 500 meters (inhouse)
+Message size: max. 16 kb
+Packet Error Rates (PER): 50 %
+Send and receive: Not simultaneously
+
+| Aspect   | LoRaWAN |
+|------------------------------------------------------------------------------------------|-------------------------------------------|
+| Range:   | 200 to 500 meters (with elements between) |
+| Package size (one transmission)                                          |max. 16 kb 
+| Packet Error Rates (PER):                                       |  50 % or more                                         
+| Send and receive:                                               | not simultaneously       |                                  
+
+Source: https://www.emnify.com/de/iot-glossar/was-ist-lorawan (access 16.09.2022)
