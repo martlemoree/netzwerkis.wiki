@@ -3,3 +3,4 @@
 # [Hardware configuration](https://github.com/martlemoree/netzwerkis/wiki/Hardware-configuration)
 # [Construction plan](https://github.com/martlemoree/netzwerkis/wiki/Construction-plan)
 # [Securities](https://github.com/martlemoree/netzwerkis/wiki/Securities)
+# [Alternative solutions](https://github.com/martlemoree/netzwerkis/wiki/Alternative-Solutions)
