@@ -1,13 +1,17 @@
+In general, we think that for our usecase a stable network with a low ping is more important than a high bandwith/uplink speed.
+
 For our test we have used a [LIDL Connect Data S tariff](https://www.lidl.de/de/asset/other/2021-02-25_LIDL_Connect_Data_S.pdf). The max. available speed is the following:
 
-![image](https://user-images.githubusercontent.com/26109315/191023221-f66937e6-e11e-4b7a-b855-2e6afca20aea.png)   
+<img src="https://user-images.githubusercontent.com/26109315/191023221-f66937e6-e11e-4b7a-b855-2e6afca20aea.png" width="550">   
+
 (Source: https://www.lidl.de/de/asset/other/2021-02-25_LIDL_Connect_Data_S.pdf, access 19.09.2022)
 
 # Speedtest inhouse
 
 To simulate a szenario with bad network access, we have checked the network speed inhouse at the [HTW campus Treskowallee](https://www.htw-berlin.de/campus/campus-treskowallee/).
 
-![image](https://user-images.githubusercontent.com/26109315/191024017-8bc68e88-e84d-45a6-964d-86d2a280be1b.png)  
+<img src="https://user-images.githubusercontent.com/26109315/191024017-8bc68e88-e84d-45a6-964d-86d2a280be1b.png" width="450">   
+
 We have made two checks at the same day (15.09.2022). The results show, that the speed is changing (maybe due to different usage of the cell).
 
 # Speedtest at Radbahn
@@ -19,11 +23,12 @@ The first test at [Skalitzerstr. 28](https://www.openstreetmap.org/#map=19/52.49
 ![image](https://user-images.githubusercontent.com/26109315/191028092-bfb75b10-5265-4d84-9283-fdeaca25af99.png)
 
 ~10 meters away we have still a good network speed:
-![image](https://user-images.githubusercontent.com/26109315/191029194-36196398-58b5-4cd6-ae58-7f4f7ab9cf4b.png)
+
+<img src="https://user-images.githubusercontent.com/26109315/191029194-36196398-58b5-4cd6-ae58-7f4f7ab9cf4b.png" width="350">   
 
 But in a distance of 40 m away from the router, we have experienced a weaker speed:
 
-![image](https://user-images.githubusercontent.com/26109315/191029627-0a71c389-82bd-49b3-bc6d-416b264e68e3.png)
+<img src="https://user-images.githubusercontent.com/26109315/191029627-0a71c389-82bd-49b3-bc6d-416b264e68e3.png" width="350">   
 
 The phone disconnected automatically because the network had a bad quality:
 
