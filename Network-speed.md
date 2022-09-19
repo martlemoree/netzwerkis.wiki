@@ -12,13 +12,28 @@ We have made two checks at the same day (15.09.2022). The results show, that the
 
 # Speedtest at Radbahn
 
-We have made four speed tests on 16.09.2022 at different locations and with different proximity to the router. We used a motorola Edge Plus to do the speedtests with the google speedtest tool (Servers in Hamburg). The phone has changed automatically between 2,4 and 5 Ghz.
+We have made four speed tests on 16.09.2022 at different locations and with different proximity to the router. We used a motorola Edge Plus to do the speedtests with the google speedtest tool (servers in Hamburg). The phone has changed automatically between 2,4 and 5 Ghz wifi. We always had no things between the router and the phone.
 
 The first test at [Skalitzerstr. 28](https://www.openstreetmap.org/#map=19/52.4990955/13.4233561) shows that we get nearly the maximum possible speed and a good ping.
 
 ![image](https://user-images.githubusercontent.com/26109315/191028092-bfb75b10-5265-4d84-9283-fdeaca25af99.png)
 
-~10 meters away we have 
+~10 meters away we have still a good network speed:
+![image](https://user-images.githubusercontent.com/26109315/191029194-36196398-58b5-4cd6-ae58-7f4f7ab9cf4b.png)
+
+But in a distance of 40 m away from the router, we have experienced a weaker speed:
+
+![image](https://user-images.githubusercontent.com/26109315/191029627-0a71c389-82bd-49b3-bc6d-416b264e68e3.png)
+
+The phone disconnected automatically because the network had a bad quality:
+
+![image](https://user-images.githubusercontent.com/26109315/191029870-9a403c53-e2e5-40ff-b95b-438f6d6c694a.png)
+
+After 43 m, the wifi was very unstable and with bad connection speed:
+
+![image](https://user-images.githubusercontent.com/26109315/191030087-31699454-b2b8-4403-bf6e-0f6f8b65aba3.png)
+
+To sum up, we have measured that the router sends in a range of ~35 m when nothing is between.
 
 ## Wifi networks in range
 
