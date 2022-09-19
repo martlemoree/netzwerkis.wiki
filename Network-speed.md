@@ -12,7 +12,13 @@ We have made two checks at the same day (15.09.2022). The results show, that the
 
 # Speedtest at Radbahn
 
-We have made 
+We have made four speed tests on 16.09.2022 at different locations and with different proximity to the router. We used a motorola Edge Plus to do the speedtests with the google speedtest tool (Servers in Hamburg). The phone has changed automatically between 2,4 and 5 Ghz.
+
+The first test at [Skalitzerstr. 28](https://www.openstreetmap.org/#map=19/52.4990955/13.4233561) shows that we get nearly the maximum possible speed and a good ping.
+
+![image](https://user-images.githubusercontent.com/26109315/191028092-bfb75b10-5265-4d84-9283-fdeaca25af99.png)
+
+~10 meters away we have 
 
 ## Wifi networks in range
 
