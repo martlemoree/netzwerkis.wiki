@@ -2,7 +2,7 @@ This tutorial shows, how you can setup the mobile Router TP-Link AC750AC with th
 
 <img src="https://user-images.githubusercontent.com/26109315/190372370-a571cc39-49e2-41e8-bd5a-e74494e4b2ca.png" width="150">
 
-For more Details regarding the Hardware see XXX (LINK HERE).
+For more Details regarding the Hardware see [Hardware list](https://github.com/martlemoree/netzwerkis/wiki/Hardware-list).
 
 # Background
 
