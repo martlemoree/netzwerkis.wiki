@@ -25,7 +25,7 @@ Before you research for tariffs, we suggest that you answer the following questi
 
 This category includes tariffs for use in normal smartphones. We can differ between smartphone tariffs (with telephone, SMS and data) and data tariffs (just data usage, intended for surfsticks and mobile routers).
  
-For our usecase we suggest data tariffs, because there you do not pay for an included SMS or telephone flatrate. You can decide between a monthly fee and a payment per useage. Furtheremore there are contract and prepaid tariffs. Some tariffs limit the data usage after the included amount is used within a month.
+For our use case we suggest data tariffs, because there you do not pay for an included SMS or telephone flatrate. You can decide between a monthly fee and a payment per usage. Furthermore there are contract and prepaid tariffs. Some tariffs limit the data usage after the included amount is used within a month.
 
 If the monthly data usage is known, a contract based tariff is normally the cheapest option.
 
@@ -50,7 +50,7 @@ Most IoT-tariffs are available for business consumers. But some providers also o
 
 ## Find an IoT contract
 
-In the german IoT-Market do not exist comparison websites. Because of this, here is a selection of companies.
+In the german IoT-Market comparison websites do not exist. Because of this, here is a selection of companies.
 
 Resellers
 
@@ -69,3 +69,36 @@ German Network providers
 * https://iot.telefonica.de/
 * https://iot.telekom.com/de/netze-tarife/iot-tarife
 * https://www.vodafone.de/business/loesungen/internet-of-things/
+
+# Realisation for Reallabor Radbahn Prototype
+For our prototype we choose a _Lidl Connect_ 750MB pre-paid data tariff with a one month contract period.
+In this chapter we want to give an insight on why we chose this tariff and which network we suggest for a longterm solution.
+
+For our choice of network provider we used the checklist mentioned above.
+
+1. **Will you use private or commercial tariffs?**
+As we only worked on this project for a short period of time, we chose a private pre-paid tariff with a one month contract period.
+For a professional and longtime solution though we would suggest a commercial IoT-tariff.
+
+2. **Which network provider offers best network quality in the region of usage?**
+To answer this question we checked the network quality in the area of the testing route of Reallabor Radbahn between the subway stations _Kottbusser Tor_ and _Görlitzer Bahnhof_. Since we did not trust the information on the providers own websites, we used an independent [comparison website](https://www.nperf.com/de/map/DE/2950159.Berlin/-/signal/) to check the network quality in this area.
+In the following three illustrations you can see the network quality of _O2 Mobile_, _Telekom_ and _Vodafone Mobile_:
+
+_O2 Mobile_ (access 16.09.2022)
+
+_Telekom_ (access 16.09.2022)
+
+_Vodafone Mobile_ (access 16.09.2022)
+
+As explained in the agenda the red color means 4G network. Our surfstick only provides up to 4G so in our case we could have chosen any of the providers listed above. If a 5G compatible hardware is used and 5G is asked for, in this example _Vodafone Mobile_ would be the best option.
+
+3. **How much data usage can be expected?**
+In our prototype case we do not need a lot of data volume so we decided to go for the cheapest version with 750MB per month.
+Depending on how many sensors are connected to the network and how much data will be exchanged, you may consider a contract with more data volume.
+
+4. **Are there requirements regarding the latency?**
+For this project there should not be too much of latency since we don't want to show wrong information on the led-speed-lights. We want to have a quick network so that our led-speed-lights always show realtime information on how to fast one has to cycle to get the next green light.
+As already mentioned our hardware does not support 5G, otherwise it would be a great option to prevent latency.
+
+5. **When should it be possible to end the contract? After a month or some years?**
+For our prototype we chose a short-term contract. But for a long-term solution an IoT-tariff with a longer contract period is a good and cheap choice.
