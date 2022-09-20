@@ -26,20 +26,20 @@ This chapter shows possible batteries for a power supply of all components.
 
 # PoE Network
 
-Instead of using standard power cables, it is possible to transfer the necessary power over the network (patch) cable. This is called PoE (Power over Ethernet) and a IEEE Standard ([Specificaton](https://www.ieee802.org/3/)).
+Instead of using standard grid power, it is possible to transfer the necessary power over the network (patch) cable. This is called PoE (Power over Ethernet) and a IEEE Standard ([Specificaton](https://www.ieee802.org/3/)).
 
-It is possible to transfer up to 54 V with up to 71 watts ([source](https://de.wikipedia.org/wiki/Power_over_Ethernet#Leistungseinspeisung), access 20.09.2022). That is enough for our usecase.
+It is possible to transfer up to 54 V with max. 71 watts ([source](https://de.wikipedia.org/wiki/Power_over_Ethernet#Leistungseinspeisung), access 20.09.2022). That is enough for our usecase.
 
 ## Pro and Cons
 
 The benefit is that just one cable is necessary. That is cheaper and requires less effort in planning.
 
-On the other hand, PoE networks have a smaller range (because of electric effects, see https://en.wikipedia.org/wiki/Power_over_Ethernet#Power_capacity_limits). The cables can be between 3 and 5 times warmer than cables without PoE. The max. lengh is (just) 100 meters ([source](https://helpcenter.engeniustech.com/hc/en-us/articles/234752768-Is-there-a-length-limit-to-PoE-cable-runs-), access 20.09.2022).
+On the other hand, PoE networks have a smaller range (because of electric effects, see [Wikipedia](https://en.wikipedia.org/wiki/Power_over_Ethernet#Power_capacity_limits) (access 20.09.2022)). The cables can be between 3 and 5 times warmer than cables without PoE. The max. lengh is (just) 100 meters ([source](https://helpcenter.engeniustech.com/hc/en-us/articles/234752768-Is-there-a-length-limit-to-PoE-cable-runs-), access 20.09.2022).
 
 ## Requirements
 
-* Cables with CAT Standard 5 or better. We recommend the industry standard CAT 7, because of the higher diameter (see https://de.wikipedia.org/wiki/Power_over_Ethernet#Herausforderungen).
-* PoE power source (injector or PoE switch). There are some solutions with battteries available, but we suggest a power source of standard 230 V.
+* Cables with CAT Standard 5 or better. We recommend the industry standard CAT 7, because of the higher diameter (see [Wikipedia](https://de.wikipedia.org/wiki/Power_over_Ethernet#Herausforderungen), access 20.09.2022).
+* PoE power source (injector or PoE switch). There are some solutions with battteries available. The most reliable solution is a power source of standard 230 V.
 * PoE to USB adapter. Because our [hardware](https://github.com/martlemoree/netzwerkis/wiki/Hardware-list) works with USB power (5 V), we need a converter from PoE to USB. This devices cost about 10 to 15 €. We haven´t found a adapter that is certified for outdoor use.
 
 ## Final thoughts
