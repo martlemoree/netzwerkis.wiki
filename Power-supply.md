@@ -25,12 +25,13 @@ An important thing to note is that a lot of powerbanks have a security function 
 The main advantage of a powerbank solution is the availability of power at any location. For our use case this is a good solution, since there is no other power source at the Radbahn at the moment (September 2022).
 
 On the other hand there are a lot of things to consider when using powerbanks as the only power source. Depending on how much capacity a powerbank has, it needs to be loaded frequently. With regard to our security solution by hanging the hardware really high, so it does not get stolen, this is not a good option. Also depending on how many powerbanks are being used, switching/loading them all takes a lot of time and effort.
-##Possible powerbanks
+
+## Tested powerbanks
 For our prototype we tested two powerbanks, which are listed below. Both of them did not turn themselves off because of low consumption.
 |Device|capacity|test result|
 |--|--|--|
 |[INIU Power Bank](https://www.amazon.de/INIU-10000mAh-Ladeger%C3%A4t-Powerbank-kompatibel/dp/B07PNL5STG/ref=sr_1_4?keywords=iniu+powerbank&qid=1663230460&sr=8-4)|10000mAh|In our test-lab this powerbank performed good and did not unload too fast. At the test-route though where more WiFi data usage was necessary, the powerbank unloaded really fast, so that it would not be usable for a real scenario.|
-|tbd|tbd|tbd|
+|[LogiLink Powerbank Solar](https://www.amazon.de/dp/B01HOCNDSM?tag=testberichte_sub1-21&ascsubtag=12853_515144_632a0a72_632a0a72&th=1)|5000 mAh|This powerbank also unloaded too fast at the test-route. The solar panel is too small, so that it recharges slower than it unloads by providing power to the network. So this would also not be usable for a real scenario.|
 
 For more information about these powerbanks, take a look at our [hardware](https://github.com/martlemoree/netzwerkis/wiki/Hardware-list) page.
 # PoE Network
