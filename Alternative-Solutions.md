@@ -24,3 +24,5 @@ LoRaWAN (Long Range Wide Area Network) is a network standard which allows connec
 | Send and receive:                                               | not simultaneously       |                                  
 
 Source: https://www.emnify.com/de/iot-glossar/was-ist-lorawan (access 16.09.2022)
+
+There are a lot of Open Source LoRaWAN Projects that can be used to realize a connection. Also, there is a global open LoRaWAN network called [The Things Network](https://www.thethingsnetwork.org/). You can check the coverage [here](https://ttnmapper.org/heatmap/).
