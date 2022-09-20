@@ -1,6 +1,6 @@
 # [Hardware list](https://github.com/martlemoree/netzwerkis/wiki/Hardware-list)
 # [Network speed](https://github.com/martlemoree/netzwerkis/wiki/Network-speed)
-# [Mobile network tariffs](https://github.com/martlemoree/netzwerkis/wiki/Mobile-Network-tariffs-for-IoT)
+# [Mobile network tariffs](https://github.com/martlemoree/netzwerkis/wiki/Mobile-Network-tariffs)
 # [Hardware configuration](https://github.com/martlemoree/netzwerkis/wiki/Hardware-configuration)
 # [Construction plan](https://github.com/martlemoree/netzwerkis/wiki/Construction-plan)
 # [Power supply](https://github.com/martlemoree/netzwerkis/wiki/power-supply)
