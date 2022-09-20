@@ -1,4 +1,4 @@
-The following page compares different options to realize a mobile network connection.
+The following page compares different options to realize a mobile network connection in Germany.
 
 # Requirements
 
