@@ -8,9 +8,9 @@ Because WiFi doesn´t work in a distance of 9 km (full lenght of the Radbahn), w
 
 # Hardware usage
 
-|Device|Connection|Consumption|
-|--|--|--|
-|Router tbd|tbd|tbd|
+|Device|Connection|Consumption|Note|
+|--|--|--|--|
+|Switch tbd|tbd|tbd|The Switch comes with a 230 V power adapter. But we have found out, that the Switch works as well with USB-Power. We used a [adapter](https://www.amazon.de/Aukru-Konverter-Multi-Adapterkabel-Verschiedene-elektronische/dp/B08PP7H7KP/ref=asc_df_B08PP7H7KP/) to connect it to a power bank (see next chapter).|
 
 For more details see [hardware list](https://github.com/martlemoree/netzwerkis/wiki/Hardware-list).
 
