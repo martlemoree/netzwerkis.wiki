@@ -83,12 +83,14 @@ For a professional and longtime solution though we would suggest a commercial Io
 2. **Which network provider offers best network quality in the region of usage?**
 To answer this question we checked the network quality in the area of the testing route of Reallabor Radbahn between the subway stations _Kottbusser Tor_ and _Görlitzer Bahnhof_. Since we did not trust the information on the providers own websites, we used an independent [comparison website](https://www.nperf.com/de/map/DE/2950159.Berlin/-/signal/) to check the network quality in this area.
 In the following three illustrations you can see the network quality of _O2 Mobile_, _Telekom_ and _Vodafone Mobile_:
+<img width="1202" alt="image" src="https://user-images.githubusercontent.com/77891007/191258416-e1236302-5c69-482d-ba5f-f9ed0e020632.png">
+O2 Mobile (access 16.09.2022)
 
-_O2 Mobile_ (access 16.09.2022)
+<img width="1202" alt="image" src="https://user-images.githubusercontent.com/77891007/191258561-844d46c4-7e54-41bc-a0a6-e700a6fb3147.png">
+Telekom (access 16.09.2022)
 
-_Telekom_ (access 16.09.2022)
-
-_Vodafone Mobile_ (access 16.09.2022)
+<img width="1201" alt="image" src="https://user-images.githubusercontent.com/77891007/191258688-dbe66b57-3ffc-498a-875b-e1ca8f792db2.png">
+Vodafone Mobile (access 16.09.2022)
 
 As explained in the agenda the red color means 4G network. Our surfstick only provides up to 4G so in our case we could have chosen any of the providers listed above. If a 5G compatible hardware is used and 5G is asked for, in this example _Vodafone Mobile_ would be the best option.
 
