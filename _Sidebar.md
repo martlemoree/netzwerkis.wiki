@@ -7,3 +7,4 @@
 # [Construction plan](https://github.com/martlemoree/netzwerkis/wiki/Construction-plan)
 # [Power supply](https://github.com/martlemoree/netzwerkis/wiki/power-supply)
 # [Securities](https://github.com/martlemoree/netzwerkis/wiki/Security)
+# [Suggestions for realization](https://github.com/martlemoree/netzwerkis/wiki/Suggestions-for-realization)
