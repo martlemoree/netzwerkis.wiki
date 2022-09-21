@@ -23,13 +23,26 @@ There are a lot of Open Source LoRaWAN Projects that can be used to realize a co
 
 # Public Wifi
 
-It is possible to get a free internet connnection via the following projects:
+It is possible to get a free internet connection via wifi through the following projects:
 
 ## Freifunk
 
-Freifunk is a community based project to realize a decentral wifi network. There are different 
+Freifunk is a community based project to realize a decentral wifi network.
+
+According to the [map](https://berlin.freifunk.net/network/map/) there is no full coverage for the prototype track available. Furthermore, the network can be seen as unstable, because most accesspoints are provided by private people. They can limit or remove the access at any time.
 
 ## Public Wifi Berlin
 
+Based on a initiative of the berlin governement, there are several free wifi hotspots in Berlin. Unfortunately, on our test track there are no accesspoints (checked on 21.09.2022 via [mabb map](https://www.publicwifi.de/)).
+
+Furthermore, the project operator is currenty changing and because of this there can be connection interruptions ([source](https://www.tagesspiegel.de/berlin/free-wifi-berlin-soll-dauerhaft-angeboten-werden-4301992.html), access 21.09.2022).
+
 ## BVG WiFi
 
+The BVG offers free wifi at all train stations. It is unclear, if a usage for the purpose of this project is allowed.
+
+To use the wifi, the [acceptance of the terms and conditons](http://www.hotsplots.de/auth/login.php?res=notyet&nasid=BVG-Bahnhoefe) is necessary. Automating this step can be a technical challenge.
+
+## Summary
+
+Currently we don´t suggest to use one of the three named options as main uplink for the project. dsfafsadf If a public WiFi , this can be the best option.
