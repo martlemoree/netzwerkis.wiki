@@ -4,7 +4,7 @@ The following page contains our thoughts regarding the power supply for all comp
 
 The power consumption differs regarding the amount of data used. Another factor is the necessary transmitting power of the wifi. The router adapts the transmitting power regarding to the quality of connection (distance) of the client.
 
-Because WiFi doesn't work in a distance of 9 km (full length of the Radbahn), we have to use a wifi mesh network or a cable based connection (PoE, Power over Ethernet) connection.
+Because WiFi [doesn´t work](https://github.com/martlemoree/netzwerkis/wiki/Network-speed#wifi-networks-in-range) in a distance of 9 km (full length of the Radbahn), we have to use a wifi mesh network or a cable based connection (PoE, Power over Ethernet) connection.
 
 # Hardware usage
 
@@ -28,9 +28,9 @@ On the other hand there are a lot of things to consider when using powerbanks as
 
 ## Tested powerbanks
 For our prototype we tested two powerbanks, which are listed below. Both of them did not turn themselves off because of low consumption.
-|Device|capacity|test result|
+|Device|Capacity|Test Result|
 |--|--|--|
-|[INIU Power Bank](https://www.amazon.de/INIU-10000mAh-Ladeger%C3%A4t-Powerbank-kompatibel/dp/B07PNL5STG/ref=sr_1_4?keywords=iniu+powerbank&qid=1663230460&sr=8-4)|10000mAh|In our test-lab this powerbank performed good and did not unload too fast. At the test-route though where more WiFi data usage was necessary, the powerbank unloaded really fast, so that it would not be usable for a real scenario.|
+|[INIU Power Bank](https://www.amazon.de/INIU-10000mAh-Ladeger%C3%A4t-Powerbank-kompatibel/dp/B07PNL5STG/ref=sr_1_4?keywords=iniu+powerbank&qid=1663230460&sr=8-4)|10000 mAh|In our test-lab this powerbank performed good and did not unload too fast. At the test-route though where more WiFi data usage was necessary, the powerbank unloaded really fast, so that it would not be usable for a real scenario.|
 |[LogiLink Powerbank Solar](https://www.amazon.de/dp/B01HOCNDSM?tag=testberichte_sub1-21&ascsubtag=12853_515144_632a0a72_632a0a72&th=1)|5000 mAh|This powerbank also unloaded too fast at the test-route. The solar panel is too small, so that it recharges slower than it unloads by providing power to the network. So this would also not be usable for a real scenario.|
 
 For more information about these powerbanks, take a look at our [hardware](https://github.com/martlemoree/netzwerkis/wiki/Hardware-list) page.
@@ -65,18 +65,18 @@ Another important aspect are the high buildings around the test-route. Not at al
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/77891007/191337905-75adb433-794d-40a1-890f-00753bad55b4.png">
 
-(Source:https://www.loomsolar.com/products/loom-solar-1-panel-stand-180-watts) (access 20.09.22)
+(Source: https://www.loomsolar.com/products/loom-solar-1-panel-stand-180-watts) (access 20.09.22))
 
 ## Wind
 Another idea is to power the network with wind energy. To not only rely on the weather being windy the wind turbines could be placed on top of the subway bridge, close to where the subways pass. This way not only the natural wind but also the fast passing subways produce an airflow which turbines could turn into electricity. Especially vertical wind turbines like [this](https://de.aliexpress.com/item/4001034052696.html?_randl_currency=EUR&_randl_shipto=DE&src=google&src=google&albch=rmkt&acnt=576-373-4425&albcp=16259539900&albag=&slnk=&trgt=&plac=&crea=&netw=x&device=c&mtctp=&albbt=Google_7_rmkt&gclid=CjwKCAjwyaWZBhBGEiwACslQo9Jnaa3o97imBN1K8XbWq9sNU0rlCAY5rAJ5Wazoz4JyETjbLppaMxoCpycQAvD_BwE&aff_fcid=77c687c10bd341c79dfc267e5380287e-1663698406756-04413-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=77c687c10bd341c79dfc267e5380287e-1663698406756-04413-UneMJZVf&terminal_id=615009dc5eac47019ccecaa194ac6ea9&afSmartRedirect=y) one would be a good idea since the subways pass in opposite directions.
 
 ![image](https://user-images.githubusercontent.com/77891007/191336128-434d2ef6-6c64-41c6-bc71-e1a3742f6029.png)
 
-(Source: https://www.amazon.de/Windturbine-Windkraftanlage-Magnetschweben-Aufrechter-Windgenerator/dp/B09FHM8PG8) (access 20.09.22)
+(Source: https://www.amazon.de/Windturbine-Windkraftanlage-Magnetschweben-Aufrechter-Windgenerator/dp/B09FHM8PG8) (access 20.09.22))
 
 ## Kinetic Energy
 A quite new sustainable solution to generate electricity is the usage of kinetic energy. There are already solutions where footsteps from pedestrians are being used to generate power through panels on the floor which turn the kinetic energy into electricity (e.g. from [pavegen](https://www.pavegen.com/)). These panels could be placed at the pedestrian crosswalks to generate power for our network. This would be a bigger investment with complex construction work.
 
 <img width="978" alt="image" src="https://user-images.githubusercontent.com/77891007/191338728-cff321da-f192-4c0a-b381-a74e06d3ce24.png">
 
-(Source: https://www.youtube.com/watch?v=VD15-2Uriyc&t=62s&ab_channel=TechCrunch) (access 20.09.22)
+(Source: https://www.youtube.com/watch?v=VD15-2Uriyc&t=62s&ab_channel=TechCrunch) (access 20.09.22))
