@@ -45,4 +45,8 @@ To use the wifi, the [acceptance of the terms and conditons](http://www.hotsplot
 
 ## Summary
 
-Currently we don´t suggest to use one of the three named options as main uplink for the project. dsfafsadf If a public WiFi , this can be the best option.
+Currently we don´t suggest to use one of the three named options as main uplink for the project. 
+
+If a public WiFi is offered within the test track, that can be a option (usage must be allowed by ITDZ). 
+
+If the BVG allows a usage, that can also be a possiblity. But then it is necessary to think about a additional connection, because no BVG station is within the test track.
