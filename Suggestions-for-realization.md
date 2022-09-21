@@ -1,10 +1,10 @@
-This page sums up the discussed realization options. We focus on a 320 m prototype track and not the full ~ 9 km length.
+This page sums up the discussed realization options. We focus on a 320 m prototype track and not the full ~ 9 km length. LINK TO MAP
 
 # Uplink
 
-We suggest to use a mobile network IoT-tariff. In best case with 5G.
+We suggest to use a mobile network IoT-tariff. In best case with 5G. [More details](https://github.com/martlemoree/netzwerkis/wiki/Mobile-Network-tariffs)
 
-Options with public Wifi or LoRaWAN doesn´t fit the requirements.
+Options with [public Wifi](https://github.com/martlemoree/netzwerkis/wiki/Alternative-Uplinks#public-wifi) or [LoRaWAN](https://github.com/martlemoree/netzwerkis/wiki/Alternative-Uplinks#lorawan) doesn´t fit the requirements.
 
 # Connection between devices
 
@@ -25,6 +25,5 @@ If there is no grid power access within the range (100 m) of a PoE cable possibl
 # Open questions and next steps
 
 * Is a power source for all devices on the test track available?
-* 
+* How much data volume per month can be expected?
 * Which mobile network provider offers the best availability on the desired position of the uplink?
-* 
