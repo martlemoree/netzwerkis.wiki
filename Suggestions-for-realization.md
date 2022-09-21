@@ -8,11 +8,13 @@ Options with [public Wifi](https://github.com/martlemoree/netzwerkis/wiki/Altern
 
 # Connection between devices
 
-For this decision the question about the power source is most important. If the Radbahn installs lights for the whole track, this power grid can be used to power the devices. In this case a wide range radio relay (wifi based) is the best and cheapest option. The track hasn´t road bends.
+For this decision the question about the power source is most important. If the Radbahn installs lights for the whole track, this power grid can be used to power the devices. In this case a [radio relay (wifi based) connection](https://github.com/martlemoree/netzwerkis/wiki/Network) is the best and cheapest option. The track hasn´t road bends.
 
 ## Solution without full-lenght power grid
 
 If there is no power source for each device available, we suggest a patch cable based infrastructure. This has the benefit that only one cable is necessary for data and power supply.
+
+LINK
 
 # Power source
 
@@ -20,7 +22,7 @@ The most stable option is a grid power source. If this cannot be realized at all
 
 ## Renewable energy
 
-If there is no grid power access within the range (100 m) of a PoE cable possible, the use of a alternative power source is necessary. Because of aspects of costs, reliablitiy, vandalism protection and monument protection 
+If there is no grid power access within the range (100 m) of a PoE cable possible, the use of a alternative power source is necessary. Because of aspects of costs, reliablitiy, vandalism protection and monument protection, we prefer the [solar based option](https://github.com/martlemoree/netzwerkis/wiki/Power-supply) with a high capacity battery.
 
 # Open questions and next steps
 
