@@ -31,7 +31,7 @@ Freifunk is a community based project to realize a decentral wifi network.
 
 According to the [map](https://berlin.freifunk.net/network/map/) there is no full coverage within the prototype track available. Furthermore, the network can be seen as unstable, because most accesspoints are provided by private people. They can limit or remove the access at any time.
 
-## Public Wifi Berlin
+## Open Wifi networks
 
 Based on a initiative of the berlin governement, there are several free wifi hotspots in Berlin. Unfortunately, on our test track there are no accesspoints (checked on 21.09.2022 via [mabb map](https://www.publicwifi.de/)).
 
