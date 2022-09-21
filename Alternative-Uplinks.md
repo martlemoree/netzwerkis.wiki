@@ -21,7 +21,7 @@ Source: https://www.emnify.com/de/iot-glossar/was-ist-lorawan (access 16.09.2022
 
 There are a lot of Open Source LoRaWAN Projects that can be used to realize a connection. Also, there is a global open LoRaWAN network called [The Things Network](https://www.thethingsnetwork.org/). You can check the coverage [here](https://ttnmapper.org/heatmap/).
 
-# Public Wifi
+# Open Wifi networks
 
 It is possible to get a free internet connection via wifi through the following projects:
 
@@ -31,7 +31,7 @@ Freifunk is a community based project to realize a decentral wifi network.
 
 According to the [map](https://berlin.freifunk.net/network/map/) there is no full coverage within the prototype track available. Furthermore, the network can be seen as unstable, because most accesspoints are provided by private people. They can limit or remove the access at any time.
 
-## Open Wifi networks
+## Public Wifi Berlin
 
 Based on a initiative of the berlin governement, there are several free wifi hotspots in Berlin. Unfortunately, on our test track there are no accesspoints (checked on 21.09.2022 via [mabb map](https://www.publicwifi.de/)).
 
