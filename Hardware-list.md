@@ -35,6 +35,7 @@ Included in the router delivery.
 
 ## Patch cable
 Best to order cat. 7 or above patch cable for a better connection.
+
 [Patch cable, 0,25m](https://kurze-kabel.de/p/premium-lan-patch-kabel-schwarz-cat-7-25cm)
 
 [Patch cable, 50m](https://www.amazon.de/Multi-Cables-CAT6-Au%C3%9Fen-Verwendung-wasserdicht/dp/B00EOTHDWQ/ref=sr_1_1_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=A7ZEZEWSPF3T&keywords=lan%2Bkabel%2B75m&qid=1663747561&s=ce-de&sprefix=lan%2Bkabel%2B75m%2Celectronics%2C90&sr=1-1-spons&th=1)
