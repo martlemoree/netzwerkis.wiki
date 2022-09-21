@@ -1,4 +1,4 @@
-This page sums up the discussed realization options. We focus on a 320 m prototype track and not the full ~ 9 km length. LINK TO MAP
+This page sums up the discussed realization options. We focus on a [320 m prototype track](https://github.com/martlemoree/netzwerkis/blob/main/README.md) and not the full ~ 9 km length.
 
 # Uplink
 
