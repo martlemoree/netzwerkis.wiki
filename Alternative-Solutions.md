@@ -4,6 +4,7 @@ In order to provide internet across the whole route, this project identifies thr
 3. [directional radio](https://github.com/martlemoree/netzwerkis/wiki/Network#repeater-variant).
 
 Since the *KottiFlow* used the powergrid option, this project will mainly realise this alternative.
+However, the resulting suggestion of this project is  - under certain circumstances - the directional radio.
 
 In the following the two not further pursued options will be explained shortly.
 
