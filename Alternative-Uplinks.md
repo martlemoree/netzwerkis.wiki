@@ -49,4 +49,4 @@ Currently we don´t suggest to use one of the three named options as main uplink
 
 If a public WiFi is offered within the test track, that can be a option (usage must be allowed by ITDZ, the operator of the network). 
 
-If the BVG allows a usage, that can also be a possiblity. But then it is necessary to think about a additional connection, because no BVG station is within the test track.
+If the BVG allows a usage, this can also be a possiblity. But then it is necessary to think about a additional connection from the station to the test track, because no BVG station is directly there.
