@@ -20,10 +20,11 @@ The most stable option is a grid power source. If this cannot be realized at all
 
 ## Renewable energy
 
-If there is no grid power access within the range (100 m) of a PoE cable possible, the use of a alternative power source is necessary. Because of aspects of costs, reliablitiy
+If there is no grid power access within the range (100 m) of a PoE cable possible, the use of a alternative power source is necessary. Because of aspects of costs, reliablitiy, vandalism protection and monument protection 
 
 # Open questions and next steps
 
 * Is a power source for all devices on the test track available?
+* 
 * Which mobile network provider offers the best availability on the desired position of the uplink?
 * 
