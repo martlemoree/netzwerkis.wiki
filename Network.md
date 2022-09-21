@@ -13,4 +13,4 @@ Instead of laying patch cables from device to device it's also possible to chang
 Even better would be a WiFi connection with a directional radio device. So the repeaters can be spared. It is necessary that the testing lane is straight. Otherwise it would not point in the right direction.
 
 # Suggestion
-For the specific case at the testing lane between Görlitzer Park (U) and Kottbusser Tor (U) we have a straight linear direction. Therefore the best variant would be the directional radio. If the testing lane goes further and has curves you have to combine the variants to get the best connection.
+For the specific case at the testing lane between Görlitzer Park (U) and Kottbusser Tor (U) we have a straight linear direction. Therefore the best variant would be the directional radio. If the testing lane goes further and has curves you have to combine the variants to get the best connection. So directional radio for long straight parts, for a single curve or a smaller curvy part you can lay cables and for a longer curvy  section should be used a repeater solution.
