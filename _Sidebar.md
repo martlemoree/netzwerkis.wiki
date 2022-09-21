@@ -1,4 +1,5 @@
 # [Hardware list](https://github.com/martlemoree/netzwerkis/wiki/Hardware-list)
+# [Alternative Network solutions](https://github.com/martlemoree/netzwerkis/wiki/Alternative-Network-solutions)
 # [Mobile network tariffs](https://github.com/martlemoree/netzwerkis/wiki/Mobile-Network-tariffs)
 # [Mobile network speed](https://github.com/martlemoree/netzwerkis/wiki/Network-speed)
 # [Alternative Uplinks](https://github.com/martlemoree/netzwerkis/wiki/Alternative-Uplinks)
