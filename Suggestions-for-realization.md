@@ -4,11 +4,11 @@ This page sums up the discussed realization options. We focus on a 320 m prototy
 
 We suggest to use a mobile network IoT-tariff. In best case with 5G. [More details](https://github.com/martlemoree/netzwerkis/wiki/Mobile-Network-tariffs)
 
+Options with [public Wifi](https://github.com/martlemoree/netzwerkis/wiki/Alternative-Uplinks#public-wifi) or [LoRaWAN](https://github.com/martlemoree/netzwerkis/wiki/Alternative-Uplinks#lorawan) doesn´t fit the requirements.
+
 # Network
 
 For the specific case at the testing lane between Görlitzer Park (U) and Kottbusser Tor (U) we have a straight linear direction. Therefore the best variant would be the directional radio. If the testing lane goes further and has curves you have to combine the variants to get the best connection. So directional radio for long straight parts, for a single curve or a smaller curvy part you can lay cables and for a longer curvy  section should be used a repeater solution.
-
-Options with [public Wifi](https://github.com/martlemoree/netzwerkis/wiki/Alternative-Uplinks#public-wifi) or [LoRaWAN](https://github.com/martlemoree/netzwerkis/wiki/Alternative-Uplinks#lorawan) doesn´t fit the requirements.
 
 # Connection between devices
 
