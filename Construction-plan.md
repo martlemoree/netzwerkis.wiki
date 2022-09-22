@@ -1,5 +1,7 @@
 An example construction plan for 4 ESP32's.
 
+[Here](https://youtu.be/ZYiQ1CMp9oM) you can find a video that shows how the components are assembled.
+
 # Sketch
 <img width="1179" alt="Screenshot 2022-09-21 at 10 41 22" src="https://user-images.githubusercontent.com/71133462/191458024-db1f66e3-76c2-4c20-9022-23d4cfc420e3.png">
 
