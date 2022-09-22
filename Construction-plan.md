@@ -8,6 +8,6 @@ At first put the stick into the router. Plug the router in a powerbank. Afterwar
 
 Our construction plan is adapted to the testing lane from Görlitzer Bahnhof (U) to Kottbusser Tor (U) where we identified the following 4 spots for LED panels:
 
-<img src="https://user-images.githubusercontent.com/71133462/191460563-d72ecc9a-a1c3-49d6-b6ab-8e033ddd5a6e.jpeg" width="550">
+![image](https://user-images.githubusercontent.com/26109315/191696540-ec1652db-3bb6-4618-9858-84b06dbf26f0.png)
 
 That's why the lengths of the patch cables are as marked in the construction plan.
