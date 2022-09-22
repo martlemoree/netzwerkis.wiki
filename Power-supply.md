@@ -55,6 +55,9 @@ On the other hand, PoE networks have a smaller range (because of electric effect
 ## Final thoughts
 
 If we want to use a cable based connection and the length is below 100 m, PoE is the best option.
+With connection to a central power network the setup for the Radbahn test-route would look like this:
+<img width="1059" alt="image" src="https://user-images.githubusercontent.com/77891007/191734131-5cf6c15e-6f34-407f-8393-273f167f811d.png">
+
 
 # Alternative power sources
 In this chapter we would like to give some inspiration on alternative and sustainable power source solutions.
