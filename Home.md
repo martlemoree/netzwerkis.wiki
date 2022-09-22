@@ -1,1 +1,1 @@
-Welcome to the netzwerkis wiki!
+All project information is documented in this wiki. We have also created videos, which are linked in the [Readme](https://github.com/martlemoree/netzwerkis#readme).
